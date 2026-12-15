@@ -10,7 +10,7 @@ machine-code bytes as a C-style byte array:
     };
 
 Usage:
-    python coff_to_carray.py <dump.txt>
+    python coff_parser.py <dump.txt>
 """
 
 import re
